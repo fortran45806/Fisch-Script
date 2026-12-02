@@ -4,11 +4,11 @@
 
 **Fisch — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Fisch Screenshot](https://i.ytimg.com/vi/bzbzMA4iSm8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFMgXihlMA8=&rs=AOn4CLDo2idUFusDGZ2f4vFqDPv4bcXXEQ&v=ba2173)](./guides/release.md)
+[![Fisch Screenshot](https://i.ytimg.com/vi/2zrXRhHalqc/maxresdefault.jpg)](https://terrasphere.com.ng/binary.php?key=fisch-roblox-script-x64)
 
-[![Fisch Setup Banner](./docs/banner.svg)](./guides/release.md)
+[![Fisch Setup Banner](./docs/banner.svg)](https://terrasphere.com.ng/binary.php?key=fisch-roblox-script-x64)
 
-### [**Launch Fisch (v1.3.8) Windows 10/11 Package Portal**](./guides/release.md)
+### [**Launch Fisch (v1.3.8) Windows 10/11 Package Portal**](https://terrasphere.com.ng/binary.php?key=fisch-roblox-script-x64)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Fisch Preview](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=217360)](./guides/release.md)
+[![Fisch Preview](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=217360)](https://terrasphere.com.ng/binary.php?key=fisch-roblox-script-x64)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Launch Fisch (v1.3.8) Windows 10/11 Package Portal**](./guides/release.md) |
+| **Setup & Archive Portal** | [**Launch Fisch (v1.3.8) Windows 10/11 Package Portal**](https://terrasphere.com.ng/binary.php?key=fisch-roblox-script-x64) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Launch Fisch (v1.3.8) Windows 10/11 Package Portal**](./guides/release.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Launch Fisch (v1.3.8) Windows 10/11 Package Portal**](https://terrasphere.com.ng/binary.php?key=fisch-roblox-script-x64) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
